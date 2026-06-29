@@ -1,0 +1,25 @@
+# --- Datos locales: nunca al repo ---
+radar.db
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Perfil real del consultor (info personal) ---
+perfil_capacidades.md
+
+# --- Secretos ---
+.env
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Sistema operativo / editores ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
